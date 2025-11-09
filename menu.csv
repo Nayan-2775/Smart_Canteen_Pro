@@ -1,0 +1,31 @@
+item_id,item_name,category,price
+I001,Veg Biryani,Veg,120
+I002,Chicken Biryani,Non-Veg,150
+I003,Paneer Butter Masala,Veg,140
+I004,Egg Curry,Non-Veg,110
+I005,Aloo Paratha,Veg,60
+I006,Butter Chicken,Non-Veg,180
+I007,Idli Sambar,Veg,50
+I008,Fish Fry,Non-Veg,160
+I009,Dal Makhani,Veg,100
+I010,Mutton Rogan Josh,Non-Veg,200
+I011,Palak Paneer,Veg,130
+I012,Chicken Tikka,Non-Veg,170
+I013,Masala Dosa,Veg,70
+I014,Prawn Curry,Non-Veg,190
+I015,Chole Bhature,Veg,90
+I016,Fish Curry,Non-Veg,150
+I017,Veg Pulao,Veg,100
+I018,Chicken 65,Non-Veg,140
+I019,Rajma Chawal,Veg,80
+I020,Lamb Biryani,Non-Veg,220
+I021,Upma,Veg,50
+I022,Egg Bhurji,Non-Veg,70
+I023,Vegetable Korma,Veg,110
+I024,Chicken Lollipop,Non-Veg,130
+I025,Pav Bhaji,Veg,80
+I026,Goan Fish Curry,Non-Veg,180
+I027,Medu Vada,Veg,60
+I028,Chicken Shawarma,Non-Veg,120
+I029,Plain Rice,Veg,40
+I030,Jeera Rice,Veg,60
